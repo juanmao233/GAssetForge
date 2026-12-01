@@ -4,9 +4,12 @@
     "net8.0-windows7.0": {
       "Dirkster.AvalonDock": {
         "type": "Direct",
-        "requested": "[4.74.1, )",
-        "resolved": "4.74.1",
-        "contentHash": "Wf3tjZmN8cjepp5m3dlI68TzDGBnkbxLmbdGD4BkgmbpTPHC0SUSiCTI/BY55KFwWXov714DDbebSCUnl2w97Q=="
+        "requested": "[5.1.0, )",
+        "resolved": "5.1.0",
+        "contentHash": "5czGy5K2Wl2oeqxeSeHCfDl7/FUGxckK4LsbwOkF/TdLcOFEe0dnIC/GYLfbNttWZESW//f+Th1OpGCBxR7Q+Q==",
+        "dependencies": {
+          "Dirkster.AvalonDock.Core": "5.1.0"
+        }
       },
       "Dirkster.AvalonDock.Themes.VS2013": {
         "type": "Direct",
@@ -22,6 +25,11 @@
         "requested": "[3.9.0, )",
         "resolved": "3.9.0",
         "contentHash": "3lEkUzG67UWPYj/xlX5Hua3MeQQktnK0B7WGzDjLpdJpBtct7szX0E4WB3Kl6C/8bNnbkyT2eO0FSPV+9CCemw=="
+      },
+      "Dirkster.AvalonDock.Core": {
+        "type": "Transitive",
+        "resolved": "5.1.0",
+        "contentHash": "/pdmfABnyEJcS8I7sFp9XEnzqG0+skEVYn3OlEaAT6OCGUX+VjOCbWkfwVVB8zjbFkuAfPEsT0PDU44xoasoLQ=="
       },
       "SixLabors.ImageSharp": {
         "type": "Transitive",
