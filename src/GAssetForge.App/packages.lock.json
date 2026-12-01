@@ -4,17 +4,21 @@
     "net8.0-windows7.0": {
       "Dirkster.AvalonDock": {
         "type": "Direct",
-        "requested": "[4.74.1, )",
-        "resolved": "4.74.1",
-        "contentHash": "Wf3tjZmN8cjepp5m3dlI68TzDGBnkbxLmbdGD4BkgmbpTPHC0SUSiCTI/BY55KFwWXov714DDbebSCUnl2w97Q=="
+        "requested": "[5.1.0, )",
+        "resolved": "5.1.0",
+        "contentHash": "5czGy5K2Wl2oeqxeSeHCfDl7/FUGxckK4LsbwOkF/TdLcOFEe0dnIC/GYLfbNttWZESW//f+Th1OpGCBxR7Q+Q==",
+        "dependencies": {
+          "Dirkster.AvalonDock.Core": "5.1.0"
+        }
       },
       "Dirkster.AvalonDock.Themes.VS2013": {
         "type": "Direct",
-        "requested": "[4.74.1, )",
-        "resolved": "4.74.1",
-        "contentHash": "CDEvJeUM10m96BnffmqkjEKb8ipgHlimkrSyxAhHyer/v03rBU3h/NoB9UI/vUv3NqsJKl3Yof8XsgSkU0cvvA==",
+        "requested": "[5.1.0, )",
+        "resolved": "5.1.0",
+        "contentHash": "culR+PZq7ynwsRwvHFE1IYTWe113r8m4ag6I/EyRGZ1fxX53QXAKrZuUqQ1a2Rp+sJayGEfFqGMe1VA/y+NteA==",
         "dependencies": {
-          "Dirkster.AvalonDock": "4.74.1"
+          "Dirkster.AvalonDock": "5.1.0",
+          "Dirkster.AvalonDock.Themes.VS": "5.1.0"
         }
       },
       "ExcelDataReader": {
@@ -22,6 +26,19 @@
         "requested": "[3.9.0, )",
         "resolved": "3.9.0",
         "contentHash": "3lEkUzG67UWPYj/xlX5Hua3MeQQktnK0B7WGzDjLpdJpBtct7szX0E4WB3Kl6C/8bNnbkyT2eO0FSPV+9CCemw=="
+      },
+      "Dirkster.AvalonDock.Core": {
+        "type": "Transitive",
+        "resolved": "5.1.0",
+        "contentHash": "/pdmfABnyEJcS8I7sFp9XEnzqG0+skEVYn3OlEaAT6OCGUX+VjOCbWkfwVVB8zjbFkuAfPEsT0PDU44xoasoLQ=="
+      },
+      "Dirkster.AvalonDock.Themes.VS": {
+        "type": "Transitive",
+        "resolved": "5.1.0",
+        "contentHash": "sa3cV8PqGRDq10HqOSGuUUQAICyhTi+u/69W0VU0TJfBiyb3ApnvzpZapyRVdCSA0SYrafBhbLEsJvuKSAjsTg==",
+        "dependencies": {
+          "Dirkster.AvalonDock": "5.1.0"
+        }
       },
       "SixLabors.ImageSharp": {
         "type": "Transitive",
